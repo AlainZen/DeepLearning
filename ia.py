@@ -215,14 +215,14 @@ def run(name, model, epochs, lr, train_criterion=None, backbone_lr=None):
     results[name] = (n_params, test_acc, f1, f1_classes[classes.index("trash")])
 
 # ---------- 6. Expériences (commente une ligne pour ne pas la relancer) ----------
-#run("mlp", make_mlp(), epochs=10, lr=LR)
-#run("cnn", make_cnn(), epochs=10, lr=LR)
-#run("resnet18_transfer", make_resnet(), epochs=5, lr=LR)
+run("mlp", make_mlp(), epochs=10, lr=LR)
+run("cnn", make_cnn(), epochs=10, lr=LR)
+run("resnet18_transfer", make_resnet(), epochs=5, lr=LR)
 
-#run("cnn_20ep", make_cnn(), epochs=20, lr=LR)
+run("cnn_20ep", make_cnn(), epochs=20, lr=LR)
 run("cnn_weighted", make_cnn(), epochs=10, lr=LR,
     train_criterion=nn.CrossEntropyLoss(weight=class_weights))
-#run("resnet_finetune", make_resnet_finetune(), epochs=5, lr=LR, backbone_lr=1e-4)
+run("resnet_finetune", make_resnet_finetune(), epochs=5, lr=LR, backbone_lr=1e-4)
 
 # ---------- 7. Comparatif ----------
 print("\n===== COMPARATIF =====")

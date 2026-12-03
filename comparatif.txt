@@ -1,2 +1,5 @@
 modèle                     params  test acc  F1 macro  F1 trash
+mlp                     7,112,330     0.389     0.315     0.000
+cnn                       156,074     0.694     0.669     0.529
+resnet18_transfer           5,130     0.741     0.730     0.677
 cnn_weighted              156,074     0.671     0.657     0.470
