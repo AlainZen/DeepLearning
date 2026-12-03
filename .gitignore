@@ -1,0 +1,7 @@
+dataset/
+garbage/
+runs/
+runs_dechets/
+__pycache__/
+*.parquet
+data/

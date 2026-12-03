@@ -1,0 +1,2 @@
+modèle                     params  test acc  F1 macro  F1 trash
+cnn_weighted              156,074     0.671     0.657     0.470
